@@ -43,6 +43,8 @@ Hardware Page describing physical contraints
 Tutorials index
 CAN tutorial
 
+I2C related shit
+
 Resources for external
 * Programming, embedded C
 * Circuit design
