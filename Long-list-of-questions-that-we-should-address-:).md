@@ -44,9 +44,10 @@ Tutorials index
 CAN tutorial
 
 Resources for external
--- Programming, embedded C
--- Circuit design
--- PCB laout
--- Automative stuff
--- Car documentation
--- CAN documentation and CAN Open
+* Programming, embedded C
+* Circuit design
+* PCB laout
+* Automative stuff
+* Car documentation
+* CAN documentation and CAN Open
+
