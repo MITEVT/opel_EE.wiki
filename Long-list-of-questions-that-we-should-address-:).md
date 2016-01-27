@@ -9,3 +9,44 @@ https://www.quora.com/Why-should-the-use-of-dynamic-memory-allocation-in-embedde
 How does IO pins work? What is this Port/Pin combination?
 
 Why did we fork lsp21 library?
+
+How to install EVT toolchain (KiCad, lpc)?
+
+How to install configure schematic capture tools
+schematic conventions?
+pcb conventions
+coding convention (camel case)
+
+how do I write tests?
+
+How do I do static code nalysis
+
+How do I use Doxygen? How do I build Doxygen?
+
+How to flash 
+How does it work?
+Why do I need to press button flip switch
+
+Why are we use microcontroller rather than computer
+
+Why are we using the LPC11X
+
+Why are we using CAN?
+
+What batteries are we using? Charger? BMS? How did we 
+
+Toolchains page
+Architecture
+Each module
+Hardware Page describing physical contraints
+
+Tutorials index
+CAN tutorial
+
+Resources for external
+-- Programming, embedded C
+-- Circuit design
+-- PCB laout
+-- Automative stuff
+-- Car documentation
+-- CAN documentation and CAN Open
