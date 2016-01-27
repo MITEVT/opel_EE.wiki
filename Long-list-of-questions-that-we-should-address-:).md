@@ -23,6 +23,9 @@ How do I do static code nalysis
 
 How do I use Doxygen? How do I build Doxygen?
 
+
+Where to find VM with toolchain
+
 How to flash 
 How does it work?
 Why do I need to press button flip switch
