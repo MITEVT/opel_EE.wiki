@@ -57,3 +57,5 @@ Resources for external
 * CAN documentation and CAN Open
 
 make sure to put units on variables (e.g. static int time_started_since_tests_ms)
+
+why do we have the static vars that we do also link to http://stackoverflow.com/questions/572547/what-does-static-mean-in-a-c-program
