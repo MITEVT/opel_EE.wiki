@@ -8,3 +8,5 @@ To write to the microcontroller's flash, we use a program called lpc21isp, which
 
 What UART and CAN baudrate?
 
+Last three bits CAN error
+Reset after CAN bit
