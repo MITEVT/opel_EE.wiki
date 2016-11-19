@@ -5,3 +5,6 @@ When the microcontroller starts, its ROM bootloader checks whether PIO0_1 is low
 To write to the microcontroller's flash, we use a program called lpc21isp, which interfaces with the UART ISP code and writes the program's bytes.
 
 ## 
+
+What UART and CAN baudrate?
+
