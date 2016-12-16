@@ -4,3 +4,4 @@
 
 * Next, download the ARM toolchain from apt package repositories: `gcc-arm-embedded` (https://launchpad.net/~team-gcc-arm-embedded/+archive/ubuntu/ppa) and follow the three instructions on there!
 
+(`sudo add-apt-repository ppa:team-gcc-arm-embedded/ppa`, `sudo apt-get update`, and `sudo apt-get install gcc-arm-embedded`)
