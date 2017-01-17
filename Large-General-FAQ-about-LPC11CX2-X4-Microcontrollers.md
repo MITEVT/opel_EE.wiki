@@ -1,3 +1,6 @@
+# How do I get started and learn how to do things?
+
+First, install the toolchain. You can find instructions on [this page](https://github.com/MITEVT/opel_EE/wiki/Installing-the-ARM-build-toolchain). Then, obtain a breakout or development board with the an LPC and start running through [three tutorial exercises](https://github.com/MITEVT/psychic-guacamole) (blink an LED, echo characters over UART, and do communicate over CAN).
 
 What is NVIC? How does msTicks get updated?
 
