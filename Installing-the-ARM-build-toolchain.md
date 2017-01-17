@@ -8,7 +8,7 @@
  - `sudo apt-get update`
  - `sudo apt-get install gcc-arm-embedded`
 
-It is possible to get the toolchain up and running on Mac OS X using `brew` (many team members have this setup), but the details are left to the reader. On Windows, the only known way of running the toolchain is via a Unix-based VM. A VMWare image does exist, but due to its large size, has not been uploaded online. Contact [this email](evt-contact@mit.edu) if interested.
+It is possible to get the toolchain up and running on Mac OS X using `brew` (many team members have this setup), but the details are left to the reader. On Windows, the only known way of running the toolchain is via a Unix-based VM. A VMWare image does exist, but due to its large size, has not been uploaded online. Contact [this email](evt-contact@mit.edu) if interested. Username is `evt`, password is the last word in BJT.
 
 ###For getting and building EVT modules' firmware
 
