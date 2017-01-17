@@ -17,7 +17,7 @@ Again, for the firmware toolchain see [this page](https://github.com/MITEVT/opel
 ## LPC11CX2/X4 Questions
 
 ###What is NVIC? What is/how does msTicks get updated?
-[NVIC](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0471h/BABJGGFH.html) is a feature of the ARM chip architecture that allows us to program how hardware interrupts are handled. For example, the chip tells time via timer interrupts that fire at regular intervals (e.g. every 10ms). Based on NVIC configuration, when the chip receives this interrupt, it'll know what interrupt-handler function (user code that we write) to call to register and handle the interrupt.
+[NVIC](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0471h/BABJGGFH.html) is a feature of the ARM chip hardware that allows us to program how hardware interrupts are handled. For example, the chip tells time via timer interrupts that fire at regular intervals (e.g. every 10ms). Based on NVIC configuration, when the chip receives this interrupt, it'll know what interrupt-handler function (user code that we write) to call to register and handle the interrupt.
 
 ###How do we handle memory allocation for new shared variables? Why shouldn’t we use malloc() in programs for the LPC (or any other microcontroller)?
 Various reasons. See a Quora post [here](https://www.quora.com/Why-is-malloc-harmful-in-embedded-systems) and [here]
