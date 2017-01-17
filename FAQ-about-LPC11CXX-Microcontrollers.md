@@ -2,7 +2,7 @@
 
 ### How do I get started and learn how to do things?
 
-First, install the toolchain. You can find instructions on [this page](https://github.com/MITEVT/opel_EE/wiki/Installing-the-ARM-build-toolchain). Then, obtain a breakout or development board with the an LPC, connect it to your computer, and start running through [three tutorial exercises](https://github.com/MITEVT/psychic-guacamole) (blink an LED, echo characters over UART, and do communicate over CAN). You'll find skeleton templates for you to fill out on the `master` branch, and solutions on the `avocados` branch.
+First, install the toolchain. You can find instructions on [this page](https://github.com/MITEVT/opel_EE/wiki/Installing-the-ARM-build-toolchain). Then, obtain a breakout or development board with the an LPC, connect it to your computer, and start running through [three tutorial exercises](https://github.com/MITEVT/psychic-guacamole) (blink an LED, echo characters over UART, and do communicate over CAN). You'll find skeleton templates for you to fill out on the `master` branch, and solutions on the `avocados` branch. There are also a number of example programs [here](https://github.com/MITEVT/lpc11cx4-library/tree/master/examples).
 
 ### Where is documentation about the LPC?
 The holy grails of the LPC11CX2/X4 microcontroller are the [user manual](http://www.nxp.com/documents/user_manual/UM10398.pdf) and [data sheet](http://www.nxp.com/documents/data_sheet/LPC11CX2_CX4.pdf). These two datasheets will tell you the voltage/temperature/current specifications, the various pin function configurations, and how to adjust various register values to make the chip have the functionality you want.
