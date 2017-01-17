@@ -44,6 +44,9 @@ testing
 ### How do I write tests?
 Install [Unity](
 
+### How are LPC hardware peripherals configured?
+Memory mapping for each hardware peripheral, pointer to struct passed around.
+
 ### What is the documentation available for each Opel EE project? How do I contribute?
 - doxygen
 - source code comments
