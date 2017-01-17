@@ -8,4 +8,4 @@
 
 (For getting and building EVT modules' firmware)
 
-* `git clone https://github.com/MITEVT/opelEE` in any directory and run `make` in the appropriate folder!
+* `git clone --recursive https://github.com/MITEVT/opelEE` in any directory. This will download all of the various submodules in the repository containing all OpelEE projects and the shared FSAE/EVT BMS. Run `make` in the appropriate firmware folder (that has a Makefile) to compile any project.
