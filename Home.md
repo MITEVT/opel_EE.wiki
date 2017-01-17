@@ -1,6 +1,4 @@
-Welcome to the opel_EE wiki!
+## Welcome to the `Opel_EE` wiki!
 
-This page should be a set of links to questions (and their answers) concerning the MIT-EVT-EEs!
-
-(meant to document answers to commonly asked questions and help newbies (and veterans) revise about the details of how our LPC programming works)
+This page is a small trove of documentation for MIT EVT's electrical and computer engineers useful in building modules for the Opel EE vehicle.
 
