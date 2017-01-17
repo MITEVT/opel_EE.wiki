@@ -5,8 +5,8 @@ First, install the toolchain. You can find instructions on [this page](https://g
 ### Where is documentation about the LPC?
 The holy grails of the LPC11CX2/X4 microcontroller are the [user manual](http://www.nxp.com/documents/user_manual/UM10398.pdf) and [data sheet](http://www.nxp.com/documents/data_sheet/LPC11CX2_CX4.pdf). These two datasheets will tell you the voltage/temperature/current specifications, the various pin function configurations, and how to adjust various register values to make the chip have the functionality you want.
 
-### How to install EVT toolchain (KiCad, LPC)?
-Again, see  [this page](https://github.com/MITEVT/opel_EE/wiki/Installing-the-ARM-build-toolchain). To view and edit PCB layouts and circuit schematics, you'll need the latest version of [KiCAD](http://kicad-pcb.org/). I believe you'll need to 
+### How to install EVT toolset (KiCad, LPC programmer)?
+Again, for the firmware toolchain see  [this page](https://github.com/MITEVT/opel_EE/wiki/Installing-the-ARM-build-toolchain). To view and edit PCB layouts and circuit schematics, you'll need the latest version of [KiCAD](http://kicad-pcb.org/). I believe you'll need to pull and configure EVT specific KiCAD libraries, but for more information about that reach out to [us](evt-contact@mit.edu).
 
 ###What is NVIC? What is/how does msTicks get updated?
 [NVIC](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0471h/BABJGGFH.html) is a feature of the ARM chip architecture that allows us to program how hardware interrupts are handled. For example, the chip tells time via timer interrupts that fire at regular intervals (e.g. every 10ms). Based on NVIC configuration, when the chip receives this interrupt, it'll know what interrupt-handler function (user code that we write) to call to register and handle the interrupt.
