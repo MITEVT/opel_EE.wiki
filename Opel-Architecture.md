@@ -9,6 +9,7 @@ It will also provide brief descriptions of the:
 * Throttle Interface
 * Power Distribution Monitor
 * Motor Interface
+* [Battery Management System](https://github.com/MITEVT/ltc-battery-controller)
 
 
 What batteries are we using? Charger? BMS? How did we 
