@@ -7,6 +7,8 @@ First, install the toolchain. You can find instructions on [this page](https://g
 ### Where is documentation about the LPC?
 The holy grails of the LPC11CX2/X4 microcontroller are the [user manual](http://www.nxp.com/documents/user_manual/UM10398.pdf) and [data sheet](http://www.nxp.com/documents/data_sheet/LPC11CX2_CX4.pdf). These two datasheets will tell you the voltage/temperature/current specifications, the various pin function configurations, and how to adjust various register values to make the chip have the functionality you want.
 
+Most of the magic of configuring/interacting with hardware on the LPC was written by employees at NXP. You can find these function definitions in [`lpc11cx4-library/lpc_chip_11cxx_lib`](https://github.com/MITEVT/lpc11cx4-library/tree/master/lpc_chip_11cxx_lib). We link their libraries into all our LPC projects. We've forked their code (see the above link), because we've had to customize a number of libraries and fix a few bugs along the way.
+
 ### Why are we using the LPC11X? Why are we use microcontroller rather than computer?
 
 ### How to install EVT toolset (KiCad, LPC programmer)?
