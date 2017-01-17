@@ -27,6 +27,10 @@ The LPC11 multiplexes many functions for every single pin, and the user manual i
 ###How does programming work? Why did we fork `lsp21isp` library?
 Why do I need to press button flip switch
 
+When the microcontroller starts, its ROM bootloader checks whether PIO0_1 is low during startup. If it is, the microcontroller enters its programming mode. The communication protocol is determined by the pin state of PIO0_3. If PIO0_3 is low, the microcontroller configures CAN and jumps to the CAN ISP code. Otherwise, the microcontroller configures the UART and jumps to the UART ISP code.
+
+To write to the microcontroller's flash, we use a program called lpc21isp, which interfaces with the UART ISP code and writes the program's bytes.
+
 ### Are there coding conventions to follow?
 Generally, use common sense.
 make sure to put units on variables (e.g. static int time_started_since_tests_ms)
