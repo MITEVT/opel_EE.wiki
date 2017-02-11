@@ -14,4 +14,4 @@ It is possible to get the toolchain up and running on Mac OS X using `brew` (man
 
 ###For getting and building EVT modules' firmware
 
-* `git clone --recursive https://github.com/MITEVT/opelEE` in any directory. This will download all of the various submodules in the repository containing all Opel_EE projects and the shared FSAE/EVT BMS. Run `make` in the appropriate firmware folder (that has a Makefile) to compile any project.
+* `git clone --recursive https://github.com/MITEVT/Opel_EE` in any directory. This will download all of the various submodules in the repository containing all Opel_EE projects and the shared FSAE/EVT BMS. Run `make` in the appropriate firmware folder (that has a Makefile) to compile any project.
